@@ -1,0 +1,21 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  background-color: #2c387e;
+}
+
+@font-face {
+  font-family: IBM;
+  src: url('../public/fonts/IBMPlexSansArabic-Medium.ttf');
+  weight: 500;
+}
+
+.btn {
+
+  background-color: red;
+}
